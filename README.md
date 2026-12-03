@@ -2,6 +2,15 @@
 
 Trabalho prático de POO 2026/2027 (UBI). Aplicação para gerir uma coleção de livros.
 
+## Grupo
+
+| Número | Nome |
+|---|---|
+| 53584 | Rodrigo Ferreira |
+| 54111 | Vitória Sá |
+| 54482 | Inês Menezes |
+| 55129 | Henrique Marques |
+
 ## Funcionalidades
 
 - Adicionar livros e bandas desenhadas (`BandaDesenhada extends Livro`) com categoria, localização, data de aquisição (`LocalDate`) e preço.
